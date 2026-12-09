@@ -1,0 +1,17 @@
+[package]
+name = "sigmaos-dpkg-statoverride"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "dpkg-statoverride-compatible file stat override database"
+
+[lib]
+name = "sigmaos_dpkg_statoverride"
+path = "src/lib.rs"
+
+[[bin]]
+name = "dpkg-statoverride"
+path = "src/main.rs"
+
+[dev-dependencies]
+tempfile = "3"
