@@ -157,3 +157,40 @@ fn list_exit_codes_and_glob() {
         .unwrap();
     assert_eq!(out.status.code(), Some(1));
 }
+
+#[test]
+fn help_flag_exits_zero_with_usage() {
+    // Arrange + Act
+    let out = bin().arg("--help").output().unwrap();
+    // Assert
+    assert!(out.status.success(), "expected exit 0 for --help");
+    let stdout = String::from_utf8(out.stdout).unwrap();
+    assert!(
+        stdout.contains("dpkg-statoverride"),
+        "help output should mention the tool: {stdout}"
+    );
+}
+
+#[test]
+fn unknown_option_exits_two() {
+    // Arrange + Act
+    let out = bin().arg("--bogus-option").output().unwrap();
+    // Assert: unrecognised option → exit 2
+    assert_eq!(out.status.code(), Some(2), "unknown option should exit 2");
+    let stderr = String::from_utf8(out.stderr).unwrap();
+    assert!(
+        stderr.contains("error:") || stderr.contains("unknown"),
+        "stderr should mention the error: {stderr}"
+    );
+}
+
+#[test]
+fn list_empty_admindir_exits_one() {
+    // Arrange: fresh empty admindir
+    let (_t, adm) = sandbox();
+    let a = adm.to_str().unwrap();
+    // Act
+    let out = bin().args(["--admindir", a, "--list"]).output().unwrap();
+    // Assert: empty database → exit 1
+    assert_eq!(out.status.code(), Some(1), "empty --list should exit 1");
+}
