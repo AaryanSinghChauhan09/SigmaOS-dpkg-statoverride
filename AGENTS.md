@@ -28,3 +28,7 @@ cargo fmt --check
   atomic `diversions-new`+rename writes, glob --list patterns.
 - Differential-verified against real dpkg-statoverride 1.22.x: messages,
   clash/mismatch errors, exit codes, DB bytes, and rename file ops.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-dpkg-statoverride-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
