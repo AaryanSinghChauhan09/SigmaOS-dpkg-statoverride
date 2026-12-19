@@ -1,6 +1,6 @@
 ---
 name: sigmaos-dpkg-statoverride-maintenance
-description: Maintain SigmaOS-dpkg-statoverride (system): dpkg-statoverride-compatible binary control file generator
+description: "Maintain SigmaOS-dpkg-statoverride (system): dpkg-statoverride-compatible binary control file generator"
 ---
 
 # SigmaOS-dpkg-statoverride Maintenance & Parity Skill
