@@ -8,16 +8,16 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-dpkg-statoverride
 - **Description:** dpkg-statoverride-compatible binary control file generator
-- **Implementation:** Rust crate — 2 source file(s), ~782 LOC
+- **Implementation:** Rust — 3 source file(s), ~978 LOC + 3 shell script(s), ~139 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs(wiki): Debian-track readiness pointer for agents (2026-12-20)
+- **Last commit:** docs(skill): fill maintenance status fields with verified parity state (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-statoverride.git
-- **Unpushed commits:** 3
+- **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** dpkg-statoverride, sigmaos-dpkg-statoverride
