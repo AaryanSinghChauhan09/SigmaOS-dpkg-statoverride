@@ -13,6 +13,10 @@ defaults, AAA-tested code, and SigmaOS identity only.
 See `COMPONENT.toml` for the machine-readable contract (`provides`,
 `depends_on`, maturity). See `AGENTS.md` for agent/contributor rules.
 
+## Verification
+
+Differential-verified against real dpkg-statoverride 1.22.x: messages, clash/mismatch errors, exit codes, DB bytes, and rename file ops.
+
 ## See Also
 
 - [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector and registry
