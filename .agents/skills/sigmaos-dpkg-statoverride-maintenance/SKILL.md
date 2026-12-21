@@ -19,18 +19,18 @@ Use this skill whenever modifying `SigmaOS-dpkg-statoverride` code, tests, manif
 | **Category** | Package Management |
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
-| **Tier** | Not recorded |
+| **Tier** | Tier 2 |
 | **Provides** | "dpkg-statoverride", "sigmaos-dpkg-statoverride" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
 
-- **Working State:** Not recorded
-- **Maturity:** Not recorded
-- **Test Evidence:** Not recorded
-- **Next Milestone:** Not recorded
-- **CI Workflows:** Not recorded
-- **Git State:** Not recorded
+- **Working State:** Faithful port of dpkg-statoverride 1.22.x
+- **Maturity:** Production-ready for supported option surface
+- **Test Evidence:** 8 cargo tests + differential-verified vs real dpkg-statoverride 1.22.x
+- **Next Milestone:** Track upstream dpkg changes; extend coverage if new options land
+- **CI Workflows:** .github/workflows/ci.yml
+- **Git State:** `main` @ a50860a clean, pushed
 
 ## 3. Rules & Guidelines
 
