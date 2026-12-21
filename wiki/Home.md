@@ -4,7 +4,7 @@ dpkg-statoverride-compatible binary control file generator
 
 ## Overview
 
-`SigmaOS-dpkg-statoverride` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-dpkg-statoverride` — dpkg-statoverride-compatible binary control file generator. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
