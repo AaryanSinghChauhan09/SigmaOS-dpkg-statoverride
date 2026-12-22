@@ -5,7 +5,7 @@ dpkg-statoverride-compatible binary control file generator
 - **Category:** system
 - **Engine:** component
 - **Language:** rust
-- **Provides:** dpkg-statoverride, sigmaos-dpkg-statoverride
+- **Provides:** `dpkg-statoverride`, `sigmaos-dpkg-statoverride`
 
 Part of the SigmaOS multi-repository component ecosystem.
 
