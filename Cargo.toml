@@ -3,7 +3,7 @@ name = "sigmaos-dpkg-statoverride"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "dpkg-statoverride-compatible file stat override database"
+description = "dpkg-statoverride-compatible binary control file generator"
 
 [lib]
 name = "sigmaos_dpkg_statoverride"
