@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  dpkg-statoverride  sigmaos-dpkg-statoverride
+- Provides:  `dpkg-statoverride`, `sigmaos-dpkg-statoverride`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
