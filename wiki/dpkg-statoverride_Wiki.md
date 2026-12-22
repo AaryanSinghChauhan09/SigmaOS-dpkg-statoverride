@@ -6,7 +6,7 @@ dpkg-statoverride-compatible binary control file generator
 
 SigmaOS-dpkg-statoverride is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `dpkg-statoverride` `sigmaos-dpkg-statoverride`
+**Provides:** `dpkg-statoverride`, `sigmaos-dpkg-statoverride`
 
 **Depends on:** (none)
 
